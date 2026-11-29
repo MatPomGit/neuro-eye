@@ -35,3 +35,7 @@ That command should print a valid `FaceMesh` class. If it fails, reinstall the e
 - Camera enumeration prefers `/dev/video*` on Linux to reduce noisy OpenCV warnings.
 - Some drivers ignore requested FPS or resolution presets. The camera may negotiate a nearby mode.
 - On Wayland, Qt may still print harmless plugin warnings.
+
+## Licencja
+
+Kod własny: [Apache-2.0](LICENSE). Dane, nagrania, obrazy, kalibracje i materiały zewnętrzne nie są objęte tym nadaniem licencji. Zob. [NOTICE](NOTICE).
